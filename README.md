@@ -92,7 +92,6 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
    flutter pub get
    flutter run
    ```
-
 ---
 
 ## Project Structure
@@ -108,7 +107,6 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 - **Presigned Security**: Media is never public; the system uses 24h AWS Presigned URLs for secure temporary access.
 
 ---
-
 Designed with ❤️ for field engineers by **[Shourya Sonu](https://github.com/shonu72)**
 
 ---
