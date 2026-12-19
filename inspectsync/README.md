@@ -86,4 +86,4 @@ The application implements the **Tactical Architect** design system:
 
 ---
 
-Built by **[Shourya Sonu](https://github.com/shouryasonu)**
+Built by **[Shourya Sonu](https://github.com/Shonu72)**
