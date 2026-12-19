@@ -73,8 +73,8 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/shouryasonu/inspectSync.git
-   cd inspectSync
+   git clone https://github.com/Shonu72/InspectSync-Offline-First
+   cd InspectSync-Offline-First
    ```
 
 2. **Backend Setup**:
@@ -109,7 +109,7 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-Designed with ❤️ for Field Engineers by **[Shourya Sonu](https://github.com/shonu72)**
+Designed with ❤️ **[Shourya Sonu](https://github.com/shonu72)**
 
 ---
 
