@@ -1,0 +1,11 @@
+# Flutter and Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+/build/
+/coverage/
+
+# Editor files
+.idea/
+*.iml

@@ -1,6 +1,6 @@
 # InspectSync: Precision Field Operations Platform
 
-[![Full Stack](https://img.shields.io/badge/Stack-Full--Stack-blue.svg)](https://github.com/shouryasonu/inspectSync)
+[![Full Stack](https://img.shields.io/badge/Stack-Full--Stack-blue.svg)](https://github.com/Shonu72/InspectSync-Offline-First)
 [![Flutter](https://img.shields.io/badge/Frontend-Flutter-blue.svg)](./inspectsync)
 [![Node.js](https://img.shields.io/badge/Backend-Node.js-green.svg)](./inspect-backend)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 InspectSync is built on a modern, distributed architecture designed for low latency and high reliability.
 
@@ -48,7 +48,7 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Component | Technology | Why? |
 |-----------|------------|------|
@@ -62,7 +62,7 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Flutter SDK (3.22+)
@@ -95,21 +95,21 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 - **[`/inspectsync`](./inspectsync)**: The Flutter mobile application.
 - **[`/inspect-backend`](./inspect-backend)**: The Node.js REST API.
 
 ---
 
-## 🛡️ Operational Resilience
+## Operational Resilience
 - **Idempotent Sync**: Every local change has a unique `idempotencyKey` to prevent duplicate processing.
 - **Delta Pulls**: The client only pulls records changed since the `last_synced_at` timestamp, minimizing bandwidth usage.
 - **Presigned Security**: Media is never public; the system uses 24h AWS Presigned URLs for secure temporary access.
 
 ---
 
-Designed with ❤️ **[Shourya Sonu](https://github.com/shonu72)**
+Designed with ❤️ for field engineers by **[Shourya Sonu](https://github.com/shonu72)**
 
 ---
 
