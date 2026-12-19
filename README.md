@@ -9,7 +9,7 @@
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 InspectSync is built on a modern, distributed architecture designed for low latency and high reliability.
 
@@ -48,7 +48,7 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Component | Technology | Why? |
 |-----------|------------|------|
@@ -62,7 +62,7 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Flutter SDK (3.22+)
@@ -92,7 +92,6 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
    flutter pub get
    flutter run
    ```
-
 ---
 
 ## 📂 Project Structure
@@ -109,7 +108,7 @@ The UI is optimized for field visibility, featuring high-contrast dark modes, la
 
 ---
 
-Designed with ❤️ **[Shourya Sonu](https://github.com/shonu72)**
+Designed with ❤️ for field engineers **[Shourya Sonu](https://github.com/shonu72)**
 
 ---
 
